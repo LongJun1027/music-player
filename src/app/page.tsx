@@ -1,4 +1,5 @@
-import Player from "./components/Player";
+import Player from "@/components/Player";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white flex flex-col items-center justify-center">
@@ -8,6 +9,9 @@ export default function Home() {
 
       <button className="px-6 py-3 bg-white text-blue-950 rounded-full">Start Listening</button>
       <Player />
+      <p className="text-xs text-gray-400 text-center mt-4">
+        Music © Tokyo Music Walker & Ghostrifter Official | CC BY 3.0
+      </p>
     </main>
   );
 }
