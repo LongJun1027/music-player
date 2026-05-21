@@ -1,3 +1,4 @@
+import Player from "./components/Player";
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white flex flex-col items-center justify-center">
@@ -6,6 +7,7 @@ export default function Home() {
       <p className="text-purple-800 mb-10">Focus. Relax. Sleep. Jazz & LoFi for your mind.</p>
 
       <button className="px-6 py-3 bg-white text-blue-950 rounded-full">Start Listening</button>
+      <Player />
     </main>
   );
 }
